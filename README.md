@@ -4,6 +4,8 @@ Recommend a concrete AWS configuration from a workload stated in business terms,
 
 One-line framing: an experienced cloud architect who has read every compliance standard, never forgets one, and writes down their reasoning every single time.
 
+**Summary.** KGCR is a graph-grounded compliance advisor agent for AWS estates: it checks an estate against a six-control draft slice of PCI-DSS v4.0 and CIS, runs a bounded 3-pass review, and escalates to a human rather than forcing agreement. On a synthetic corpus, graph traversal caught 12 of 12 injected multi-hop defects where Checkov caught 0, the sycophancy eval held on all 3 valid pressure trials, and an expectation-first ablation (recorded as "no gain" before the run) found a graph network at 0.991 exact-set recovery against a forest at 0.941 but 0.984 with the edges removed, so the graph is not shown to be the reason. 474 tests, and no real AWS account touched; built by a three-person team (Udit, Manya, Tanmoy), with Udit writing the AI/ML code.
+
 > **BCSE355L Cloud Architecture Design Project — Phase-I submission.**
 > Course instructor: Dr. Priya V. Team: Udit (lead), Manya, Tanmoy.
 > Start with the [Project Report](docs/Project_Report.md); [CLAUDE.md](CLAUDE.md) is the governing
